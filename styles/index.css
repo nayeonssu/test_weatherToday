@@ -1,0 +1,71 @@
+/* css디자인 */
+#wrap {
+    padding:100px 0;
+}
+
+#wrap > .top {
+    display:flex; flex-flow:row nowrap; justify-content:space-between;
+    align-items:center;
+    margin:0 20px;
+    margin-bottom:15px;
+}
+#wrap > .top h1 {
+    font-size:1.563rem; font-weight:600;
+}
+#wrap > .top .refresh {
+    display:flex; align-items:center; gap:5px;
+    padding:10px 20px;
+    border:1px solid #000;
+    border-radius:50px;
+}
+#wrap > .top .refresh span {}
+#wrap > .top .refresh img {}
+
+#wrap .info {
+    margin:0 20px;
+    padding:65px 0;
+    text-align:center;
+    border-radius:16px;
+    background: linear-gradient(to bottom, #2A5ECA, #88C5EF);
+}
+#wrap .info .weather {}
+/* 바뀌는 위치 */
+#wrap .info .weather img {
+    margin-bottom:61px;
+}
+#wrap .info .weather .text {}
+#wrap .info .weather .text .top {
+    display:flex; flex-flow:column wrap;
+    gap:10px;
+}
+#wrap .info .weather .text .top h2 {
+    font-size:5.626rem;
+    font-weight:700;
+    color:#fff;
+}
+#wrap .info .weather .text .top p {
+    font-size:1.875rem;
+    color:#fff;
+}
+#wrap .info .weather .text > p {
+    font-size:1.625rem;
+    font-weight:500;
+    margin-top:50px;
+    color:#fff;
+}
+
+/* 태블릿화면 */
+@media (min-width: 768px) {
+    #wrap .info .weather .text .top {
+        display:flex; flex-flow:row wrap;
+        align-items:center;
+        justify-content:center;
+        gap:30px;
+    }
+}
+/* 데스크탑화면 */
+@media (min-width: 1024px) {
+    #wrap .info .weather .text > p {
+        font-size:2rem;;
+    }
+}
